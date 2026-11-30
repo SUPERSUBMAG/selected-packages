@@ -88,8 +88,11 @@ def main():
                     errors.append('%s@%s: Tag %s zeigt nicht auf commit' % (key + (t,)))
             except subprocess.CalledProcessError:
                 pass  # Tag lokal nicht vorhanden (z. B. vor dem Setzen) – Pruefung entfaellt
-    for name in sorted(os.listdir(os.path.join(ROOT, 'packages'))):
-        for v in sorted(os.listdir(os.path.join(ROOT, 'packages', name))):
+    def ls(*p):
+        p = os.path.join(ROOT, *p)
+        return sorted(os.listdir(p)) if os.path.isdir(p) else []
+    for name in ls('packages'):
+        for v in ls('packages', name):
             if (name, v) not in seen: errors.append('Versionsordner ohne Eintrag: packages/%s/%s' % (name, v))
     lseen = set()
     for l in rel.get('loader', []):
@@ -98,7 +101,7 @@ def main():
         if l.get('status') not in LOADER_STATUS: errors.append('Lader %s: Status ungueltig' % v)
         if not os.path.isfile(p): errors.append('Lader %s: loader.html fehlt' % v); continue
         if sri_bytes(open(p, 'rb').read()) != l.get('sri'): errors.append('Lader %s: SRI weicht ab' % v)
-    for v in sorted(os.listdir(os.path.join(ROOT, 'loader'))):
+    for v in ls('loader'):
         if v not in lseen: errors.append('Laderordner ohne Eintrag: loader/%s' % v)
     for base, dirs, files in os.walk(ROOT):
         dirs[:] = [x for x in dirs if x != '.git']
