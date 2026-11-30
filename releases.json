@@ -8,7 +8,7 @@
    "version": "0.0.1",
    "kern": "0.0.1",
    "vertrag": 1,
-   "status": "entwurf",
+   "status": "zurueckgezogen",
    "commit": "498b30954f8f7dddec090ba59ab5fe8f5a2b0029",
    "tag": "sel-test-0.0.1",
    "files": {
@@ -22,7 +22,28 @@
     }
    },
    "protokoll": "releases/test/0.0.1.md",
-   "notes": "Testpaket fuer Phase 1: prueft Vertrag, Anforderung, Inhaltswurzel, Sprache und Paket-CSS und setzt ss-pkg-on. Keine Szenen, keine Gestaltung, kein Artikeltext. Nicht fuer echte Artikel."
+   "notes": "Testpaket fuer Phase 1: prueft Vertrag, Anforderung, Inhaltswurzel, Sprache und Paket-CSS und setzt ss-pkg-on. Keine Szenen, keine Gestaltung, kein Artikeltext. Nicht fuer echte Artikel. Zurueckgezogen am 30.11.2026: prueft das eigene CSS nur einmal; laedt das JS vor dem CSS (bei jsDelivr beobachtet), faellt es faelschlich zurueck. Ersetzt durch 0.0.2."
+  },
+  {
+   "paket": "test",
+   "version": "0.0.2",
+   "kern": "0.0.2",
+   "vertrag": 1,
+   "status": "entwurf",
+   "commit": "6c74c87fe417ac3f3f66002ab375577598a575b6",
+   "tag": "sel-test-0.0.2",
+   "files": {
+    "selected.min.css": {
+     "sri": "sha384-XZcVBDR3p1jbyXt/XWaaQoxmSmzpsyF5lr57DDlWpVfFtUqKz69I6Fn1sgEmmb1z",
+     "bytes": 108
+    },
+    "selected.min.js": {
+     "sri": "sha384-mtR4q2SARBdU5p7EQe3vzgyNFU8pLJvPj5kIOXfJpOtCIB68da79pcRbihCcf7hT",
+     "bytes": 1769
+    }
+   },
+   "protokoll": "releases/test/0.0.2.md",
+   "notes": "Testpaket fuer Phase 1, Nachfolger von 0.0.1: wartet bis zu 5 s auf das eigene CSS, bevor es ss-pkg-on oder ss-pkg-failed setzt. Keine Szenen, keine Gestaltung, kein Artikeltext."
   }
  ],
  "loader": [
