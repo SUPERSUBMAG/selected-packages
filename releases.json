@@ -9,8 +9,8 @@
    "kern": "0.0.1",
    "vertrag": 1,
    "status": "entwurf",
-   "commit": null,
-   "tag": null,
+   "commit": "498b30954f8f7dddec090ba59ab5fe8f5a2b0029",
+   "tag": "sel-test-0.0.1",
    "files": {
     "selected.min.css": {
      "sri": "sha384-u9WGC946Zzx9pkK+ES8OQrR/uF++/bVD3ycfQkII9Pe0GI7CG9v7AF8nJgIAILLF",
