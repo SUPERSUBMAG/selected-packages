@@ -1,0 +1,22 @@
+<!-- SELECTED-Lader 1.0 · Vertrag 1 · nur bei gesetztem Feld „Selected Paket“ -->
+<!-- Referenzkopie. Im Webflow-Template als Code-Embed, erstes Element in .layout-selected, bedingt sichtbar: „Selected Paket“ ist gesetzt. {{…}} = Feldbindung im Designer. -->
+<style>.layout-selected .selected-theme-color{background-color:transparent!important}</style>
+<div id="ss-pkg-cfg" hidden data-pkg="{{Selected Paket}}" data-css="{{Selected SRI CSS}}" data-js="{{Selected SRI JS}}"></div>
+<script>
+(function(){"use strict";
+var d=document.documentElement,c=document.getElementById("ss-pkg-cfg").dataset,
+v=(c.pkg||"").trim(),sc=(c.css||"").trim(),sj=(c.js||"").trim(),
+m=/^([a-z0-9-]{1,40})@(\d+\.\d+\.\d+)\+([0-9a-f]{40})$/.exec(v),S=/^sha384-[A-Za-z0-9+\/]{64}$/,
+L=window.SSPKG_LOADER={v:"1.0",contract:1,fail:function(w){
+ if(d.classList.contains("ss-pkg-on")||d.classList.contains("ss-pkg-failed"))return;
+ d.classList.add("ss-pkg-failed");d.setAttribute("data-ss-pkg-error",w)}};
+d.setAttribute("data-ss-contract","1");d.setAttribute("data-ss-pkg",v.slice(0,80));
+if(!m||!S.test(sc)||!S.test(sj)){L.fail("feld");return}
+var b="https://cdn.jsdelivr.net/gh/SUPERSUBMAG/selected-packages@"+m[3]+"/packages/"+m[1]+"/"+m[2]+"/selected.min.";
+var l=document.createElement("link");l.rel="stylesheet";l.href=b+"css";l.integrity=sc;l.crossOrigin="anonymous";
+l.onerror=function(){L.fail("css")};document.head.appendChild(l);
+var s=document.createElement("script");s.src=b+"js";s.integrity=sj;s.crossOrigin="anonymous";s.async=true;
+s.onerror=function(){L.fail("js")};document.head.appendChild(s);
+setTimeout(function(){if(!d.classList.contains("ss-pkg-on"))L.fail("zeit")},8000);
+})();
+</script>

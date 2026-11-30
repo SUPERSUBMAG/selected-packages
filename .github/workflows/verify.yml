@@ -1,0 +1,21 @@
+name: verify
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Pakete pruefen (SRI, Vollstaendigkeit, Unveraenderlichkeit, Commit-Bindung)
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            python3 tools/verify.py --against origin/${{ github.base_ref }}
+          else
+            python3 tools/verify.py --against HEAD~1 || python3 tools/verify.py
+          fi

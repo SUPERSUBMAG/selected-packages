@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "cdn": "https://cdn.jsdelivr.net/gh/SUPERSUBMAG/selected-packages@{commit}/packages/{paket}/{version}/{datei}",
+ "feldwert": "{paket}@{version}+{commit}",
+ "releases": [
+  {
+   "paket": "test",
+   "version": "0.0.1",
+   "kern": "0.0.1",
+   "vertrag": 1,
+   "status": "entwurf",
+   "commit": null,
+   "tag": null,
+   "files": {
+    "selected.min.css": {
+     "sri": "sha384-u9WGC946Zzx9pkK+ES8OQrR/uF++/bVD3ycfQkII9Pe0GI7CG9v7AF8nJgIAILLF",
+     "bytes": 108
+    },
+    "selected.min.js": {
+     "sri": "sha384-jr79LcM9UxiqS4XF/bV6U/B/ylMZj00q40XV95rk9o+YVGZarMxC2FuyqzStUfMW",
+     "bytes": 1507
+    }
+   },
+   "protokoll": "releases/test/0.0.1.md",
+   "notes": "Testpaket fuer Phase 1: prueft Vertrag, Anforderung, Inhaltswurzel, Sprache und Paket-CSS und setzt ss-pkg-on. Keine Szenen, keine Gestaltung, kein Artikeltext. Nicht fuer echte Artikel."
+  }
+ ],
+ "loader": [
+  {
+   "version": "1.0",
+   "status": "entwurf",
+   "sri": "sha384-63BsyeZaQfEYFKknrT5q8wQ1QqpvCBNQhWJ2yX9lSJjvr5ruIc+U7DnuadfJnFRS",
+   "notes": "Referenzkopie des Lader-Embeds. Noch nicht im Webflow-Template (Phase 1, Schritt 3, gesonderte Freigabe)."
+  }
+ ]
+}
