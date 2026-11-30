@@ -30,8 +30,8 @@
    "kern": "0.0.2",
    "vertrag": 1,
    "status": "entwurf",
-   "commit": null,
-   "tag": null,
+   "commit": "6c74c87fe417ac3f3f66002ab375577598a575b6",
+   "tag": "sel-test-0.0.2",
    "files": {
     "selected.min.css": {
      "sri": "sha384-XZcVBDR3p1jbyXt/XWaaQoxmSmzpsyF5lr57DDlWpVfFtUqKz69I6Fn1sgEmmb1z",
