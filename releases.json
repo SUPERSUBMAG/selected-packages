@@ -29,7 +29,7 @@
    "version": "0.0.2",
    "kern": "0.0.2",
    "vertrag": 1,
-   "status": "entwurf",
+   "status": "staging-test",
    "commit": "6c74c87fe417ac3f3f66002ab375577598a575b6",
    "tag": "sel-test-0.0.2",
    "files": {
@@ -49,9 +49,9 @@
  "loader": [
   {
    "version": "1.0",
-   "status": "entwurf",
+   "status": "eingebaut",
    "sri": "sha384-63BsyeZaQfEYFKknrT5q8wQ1QqpvCBNQhWJ2yX9lSJjvr5ruIc+U7DnuadfJnFRS",
-   "notes": "Referenzkopie des Lader-Embeds. Noch nicht im Webflow-Template (Phase 1, Schritt 3, gesonderte Freigabe)."
+   "notes": "Am 30.11.2026 als Code-Embed (erstes Element in .layout-selected, bedingt: Selected Paket is set) ins Articles Template eingebaut und auf Staging veroeffentlicht. Im Designer ohne die Referenz-Kommentarzeile 2; die drei {{…}} sind dort Feldbindungen. Auf Production erst mit der naechsten regulaeren Live-Veroeffentlichung."
   }
  ]
 }
