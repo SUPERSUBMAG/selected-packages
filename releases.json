@@ -51,8 +51,8 @@
    "kern": "1.0.0",
    "vertrag": 1,
    "status": "entwurf",
-   "commit": null,
-   "tag": null,
+   "commit": "2fca48addf1d11350dd725ce4c463f0261e80171",
+   "tag": "sel-n10-1.0.0",
    "files": {
     "selected.min.css": {
      "sri": "sha384-L7PJlnayQ1ZZIVqMjfPlAqVIw6f1gKrIjbMolDQ8sJYrc7kTMTLv3fz1zD/Ka5I7",
